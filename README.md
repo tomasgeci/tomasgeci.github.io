@@ -28,6 +28,17 @@
 - [VKV PA contest log](https://vkvpa.hamradio.cz/index.php?str=edit_hlaseni)
 - [RTTY Contesting](https://www.rttycontesting.com/)
 
+### Loggers ###
+#### QSO logging
+- [QLog (Win, Linux, Mac)](https://github.com/foldynl/QLog)
+- [CQRLOG (Linux)](https://www.cqrlog.com/)
+- [Log4OM (Win)](https://www.log4om.com/)
+- [Wavelog (Web)](https://www.wavelog.org/)
+
+#### Contest logging
+- [N1MM Logger+ (Win)](https://n1mmwp.hamdocs.com/)
+- [Not1MM (Linux)](https://github.com/mbridak/not1mm)
+
 ### SOTA WWFF Links ###
 - [SOTLAS](https://sotl.as/map)
 - [OMFF](http://omff.wz.sk/)
@@ -124,7 +135,6 @@
 - [QSO Map](https://qsomap.cqgma.org/ADIF_to_Karte.php)
 - [QStory](https://yt3md.com/)
 - [EdiLog Map](https://lz5zo.org/ham/edilogmap.html)
-- [QLog](https://github.com/foldynl/QLog)
 - [SH6](https://github.com/s53zo/SH6)
 - [DX Map HB9VQQ](https://dxmap.hb9vqq.ch/v8/)
 
