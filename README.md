@@ -163,6 +163,7 @@
 - [OK1KZE pages](https://www.ok1kze.com/)
 - [OK2ZAW pages](https://ok2zaw.blogspot.com/)
 - [OK1CDJ pages](https://www.ok1cdj.com/)
+- [OK5VAS pages](https://uart.cz/)
 - [DK7ZB pages](https://www.qsl.net/dk7zb/start1.htm)
 - [DK7ZB baluns](https://www.qsl.net/dk7zb/Baluns/current_balun.htm)
 - [CQ.sk baluns and ferrites](https://cq.sk/vyber-vhodneho-feritoveho-materialu-v-radioamaterskej-praxi/)
