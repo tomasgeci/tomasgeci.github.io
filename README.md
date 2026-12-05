@@ -142,40 +142,58 @@
 - [DX Map HB9VQQ](https://dxmap.hb9vqq.ch/v8/)
 
 ### Personal pages
+#### OM
 - [OM1AEG pages](https://sites.google.com/site/om1aeg/hlavna-stranka)
 - [OM2ZZ pages](https://om2zz.blogspot.com/)
 - [OM3LU pages](https://om3lu.blogspot.com/)
 - [OM8ST pages](https://om8st.wordpress.com/)
+- [CQ.sk baluns and ferrites](https://cq.sk/vyber-vhodneho-feritoveho-materialu-v-radioamaterskej-praxi/)
+
+#### OK
+- [OK1CDJ pages](https://www.ok1cdj.com/)
+- [OK1CDJ apps](https://apps.ok1cdj.com/)
+- [OK1FCB](https://ok1fcb.webnode.cz)
+- [OK1GTH pages](http://ok1gth.nagano.cz)
+- [OK1HDU pages](http://599.cz/index.php)
 - [OK1IF pages](https://ok1if.hamqth.com/)
-- [OK2AWO blog](https://blog.ok2awo.com/)
-- [OK2HAM](https://ok2ham.cz/)
 - [OK1IKE pages 1](http://ok1ike.c-a-v.com/)
 - [OK1IKE pages 2](http://ok1ike.nagano.cz/)
+- [OK1KZE pages](https://www.ok1kze.com/)
 - [OK1UFC pages 1](https://www.sidlo.com/KV_anteny/articles_cz.htm)
 - [OK1UFC pages 2](https://www.sidlo.com/radiotechnika/index.htm)
 - [OK1UFC Smith examples](https://www.sidlo.com/KV_anteny/smith.htm)
+- [OK2AWO blog](https://blog.ok2awo.com/)
 - [OK2BUH pages](http://ok2buh.nagano.cz/)
-- [OK1HDU pages](http://599.cz/index.php)
 - [OK2FJ pages](https://www.radio-foto.eu/radio/index.php)
-- [OK1GTH pages](http://ok1gth.nagano.cz)
-- [OKDX foundation](https://www.okdxf.eu/)
-- [G4ILO pages](http://www.g4ilo.com)
-- [OK1KZE pages](https://www.ok1kze.com/)
+- [OK2HAM](https://ok2ham.cz/)
+- [OK2KKW pages](https://www.ok2kkw.com/index1.html)
 - [OK2ZAW pages](https://ok2zaw.blogspot.com/)
-- [OK1CDJ pages](https://www.ok1cdj.com/)
 - [OK5VAS pages](https://uart.cz/)
+- [OKDX foundation](https://www.okdxf.eu/)
+
+#### DL
+- [DJ0IP](https://www.dj0ip.de)
 - [DK7ZB pages](https://www.qsl.net/dk7zb/start1.htm)
 - [DK7ZB baluns](https://www.qsl.net/dk7zb/Baluns/current_balun.htm)
-- [CQ.sk baluns and ferrites](https://cq.sk/vyber-vhodneho-feritoveho-materialu-v-radioamaterskej-praxi/)
+
+#### EA
 - [EA4GPZ SAT pages](https://destevez.net/)
-- [SA5IKN](https://dxer.site)
-- [WPSD Dashboard by W0CHP](https://w0chp.net)
-- [OZ7IGY - PI4](https://www.oz7igy.dk/pi4/)
+
+#### G
+- [G4ILO pages](http://www.g4ilo.com)
+
+#### OZ
 - [OZ2M - PI4](https://rudius.net/oz2m/)
-- [OK2KKW pages](https://www.ok2kkw.com/index1.html)
-- [OK1FCB](https://ok1fcb.webnode.cz)
-- [DJ0IP](https://www.dj0ip.de)
+- [OZ7IGY - PI4](https://www.oz7igy.dk/pi4/)
+
+#### PA
 - [PA0FRI](https://www.pa0fri.com)
+
+#### SM
+- [SA5IKN](https://dxer.site)
+
+#### W
+- [WPSD Dashboard by W0CHP](https://w0chp.net)
 
 ### HAM satellite links ###
 - [Orbitron](http://www.stoff.pl/)
