@@ -39,6 +39,8 @@
 #### Contest logging
 - [N1MM Logger+ (Win)](https://n1mmwp.hamdocs.com/)
 - [Not1MM (Linux, Mac)](https://github.com/mbridak/not1mm)
+- [DXLog.net (Win)](https://dxlog.net/)
+- [TR4W (Win)](https://tr4w.net/)
 
 ### SOTA WWFF Links ###
 - [SOTLAS](https://sotl.as/map)
