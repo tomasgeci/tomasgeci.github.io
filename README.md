@@ -118,6 +118,7 @@
 - [Solar Indices](https://www.electronics-notes.com/articles/antennas-propagation/ionospheric/solar-indices-flux-a-ap-k-kp.php)
 - [Grey-line Propagation](https://www.electronics-notes.com/articles/antennas-propagation/ionospheric/greyline-propagation.php)
 - [4X4XM propagation pages](https://www.qsl.net/4x4xm/HF-Propagation.htm)
+- [HF Propagation for Beginners](https://qslshack.com/ham_radio_news/posts/hf-propagation-for-beginners.html)
 - [HamSQL solar](http://www.hamqsl.com/solar.html)
 - [NOAA WATCH](https://www.swpc.noaa.gov/products/alerts-watches-and-warnings)
 - [NOAA Forecast](https://www.swpc.noaa.gov/forecasts) *
