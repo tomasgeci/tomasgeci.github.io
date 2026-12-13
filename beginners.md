@@ -122,9 +122,9 @@ OM3KFF HamRadio Links
 - [Logger32](https://www.logger32.net/) - freeware, Windows
 - [SwissLog](https://www.swisslogforwindows.com/) - freeware, Windows
 - [Hamradio Deluxe](https://www.hamradiodeluxe.com/) - shareware, Windows
-- [KLog](https://www.klog.xyz/) - openSource, Windows, Mac, Linux
-- [Qlog](https://github.com/foldynl/QLog) - openSource, Windows, Linux
-- [CQRLOG](https://www.cqrlog.com/) - openSource, Linux
+- [KLog](https://github.com/ea4k/klog) - openSource, Windows, Mac, Linux
+- [Qlog](https://github.com/foldynl/QLog) - openSource, Windows, Linux, Mac
+- [CQRLOG](https://www.cqrlog.com/) - openSource, Linux, Mac
 - [MacLogger DX](https://www.dogparksoftware.com/MacLoggerDX.html) - shareware, Mac
 - [RumLog](https://dl2rum.de/rumsoft/RUMLog.html) - shareware, Mac
 - [RumLog2go](https://dl2rum.de/rumsoft/RUMlog2Go.html) - shareware, IOS, iPadOS
@@ -136,7 +136,7 @@ OM3KFF HamRadio Links
 - [DXlog](https://www.dxlog.net/) - freeware, Windows
 - [TR4W](https://tr4w.net/) - freeware, Windows
 - [Minos logger VHF/UHF/SHF](https://minos.sourceforge.net/) - freeware, Windows
-- [Not1mm](https://github.com/mbridak/not1mm) - openSource, Windows, Linux, Mac
+- [Not1mm](https://github.com/mbridak/not1mm) - openSource, Linux, Mac
 
 ## Významné kontesty
 
@@ -198,7 +198,7 @@ OM3KFF HamRadio Links
 - [SolarData](https://apps.apple.com/us/app/solar-data-propagation/id1298061915) - podmienky šírenia, iOS, iPadOS
 - [APRS.FI iphone](https://apps.apple.com/us/app/aprs-fi/id922155038) - APRS klient, iOS, iPadOS
 - [APRSdroid](https://aprsdroid.org/) - APRS klient, Android
-- [RepeaterBook](https://www.repeaterbook.com/index.php/en-us/) - web, iOS, iPadOS, Android
+- [RepeaterBook](https://www.repeaterbook.com/) - web, iOS, iPadOS, Android
 - [SotaFinder](https://www.zbm2.com/sota.html) - iOS, iPadOS, Android
 - Echolink - iOS, Android
 - HamAlert - iOS, Android
