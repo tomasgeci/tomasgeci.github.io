@@ -263,6 +263,7 @@
 - [MeshCore BA](https://mesh.om3kff.sk/)
 - [MeshCore Flasher](https://flasher.meshcore.dev/)
 - [MeshCore Analyzer](https://analyzer.letsmesh.net)
+- [LibreTag](https://cypherpunk.today/libretag/)
 - [Sherwood Engineering](http://sherweng.com/table.html) *
 - [MacHamradio](https://machamradio.com)
 - SWL
