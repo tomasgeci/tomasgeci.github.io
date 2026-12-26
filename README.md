@@ -209,7 +209,7 @@
 - [TinyGS LoRa](https://tinygs.com/)
 - QO-100 links
   - [QO-100 BandPlan](https://amsat-dl.org/en/new-qo-100-band-plan/)
-  - [QO-100 HowTo - Archived]([https://github.com/happysat/Es-Hail-2-Oscar-100](https://github.com/nikolagor/Es-Hail-2-Oscar-100))
+  - [QO-100 HowTo - Archived](https://github.com/nikolagor/Es-Hail-2-Oscar-100)
   - [Dish pointing 1](https://eshail.batc.org.uk/point/)
   - [Dish pointing 2](https://www.dishpointer.com/)
   - [QO-100 WebSDR Cornwall](https://eshail.batc.org.uk/nb/)
