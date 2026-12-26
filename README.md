@@ -24,7 +24,6 @@
 - [ssb-liga](https://github.com/tomasgeci/n1mm-ssb-liga)
 - [FM pohar OK](http://fmpohar.nagano.cz/prop.php)
 - [SSB liga OK/OM](http://ssbliga.nagano.cz)
-- [Radioamaterske zavody OK](http://www.ok1pmp.eu/radioamaterske-zavody/)
 - [Moon contest VHF/UHF OK](http://ok2vbz.waypoint.cz/mc/podminky/)
 - [IARU R1 VHF/UHF contest robot](https://iaru.oevsv.at/v_upld/prg_list.php)
 - [VKV PA contest log](https://vkvpa.hamradio.cz/index.php?str=edit_hlaseni)
@@ -48,7 +47,7 @@
 - [SOTLAS](https://sotl.as/map)
 - [OMFF](http://omff.wz.sk/)
 - [OMFF denniky](http://omff.wz.sk/html/denik.html)
-- [HIKING MAPS](https://mapy.hiking.sk/)
+- [HIKING MAPS](https://mapy.dennikn.sk/)
 - [HIKING](https://hiking.dennikn.sk/)
 - [MT-HIKER](https://www.mthiker.sk/)
 - [HIKING AND TRAIL RIDING MAP](https://www.wanderreitkarte.de/index.php?lang=en)
@@ -57,26 +56,23 @@
 - [OM SOTA](http://sota.telesweb.sk/)
 - [SOTA](http://sota.org.uk/)
 - [SOTADATA](http://sotadata.org.uk/)
-- [SOTAMAPS](http://www.sotamaps.org)
 - [SOTAWATCH](https://sotawatch.sota.org.uk/en/)
 - [SOTALIVE](https://www.sotalive.net/)
 - [WWFF](http://wwff.co/)
 - [WWFF Directory](http://wwff.co/directory/)
 - [WWFF logging](http://wwff.co/rules-faq/confirming-and-sending-log/)
 - [HEMA](http://hema.org.uk/)
-- [GMA](https://www.cqgma.org/)
+- [GMA](https://www.gma.rocks/)
 - [PARC Community](https://parc-community.com/)
 - [WWTOTA](https://wwtota.com/)
 
 ### Clusters ###
 - [DX SUMMIT](http://dxsummit.fi)
 - [WWFF dx cluster](http://wwff.co/dx-cluster/)
-- [WWFF simple](http://wwff.cqgma.net/ww1016.php)
 - [Hamspots - digi](http://hamspots.net)
 - [DX Watch](https://www.dxwatch.com)
 - [DX Heat](https://dxheat.com/dxc/)
 - [Holy Cluster](https://holycluster.iarc.org)
-- [DX galaxy](http://www.dxgalaxy.com)
 - [Telnet clusters 1](https://www.ng3k.com/Misc/cluster.html)
 - [Telnet clusters 2](https://www.dxcluster.info/telnet/index.php)
 - [SSH cluster HB9VQQ](https://webcluster.hb9vqq.ch) *
@@ -96,11 +92,10 @@
 ### Other links - maps, ionograms, propagation, smith, simulations ###
 - [ES MUF MAP](http://mmmonvhf.de/mufmap.php)
 - [MUF Dog](https://muf-dog.nl/)
-- [Ionogram Pruhonice](http://digisonda.ufa.cas.cz/latestFrames.htm) *
+- [Ionogram Pruhonice](https://digisonda.ufa.cas.cz/) *
 - [DX Maps](http://www.dxmaps.com/spots/mapg.php?Lan=&Frec=&ML=&Map=NA&HF=&DXC=ING2&GL=)
 - [VHF DX](http://www.vhfdx.de/iono.htm)
 - [Ionograms](http://www.g0lfp.com/ionograms/index.php)
-- [Ionograms OK1KZE](https://www.ok1kze.com/radioklub/historie-2/ionogram-a-souvislost-s-delkou-skoku-odrazem-od-ionosfery)
 - [Ionograms OK1DN](https://ok1dn.webnode.cz/news/ionogram/)
 - [VOACAP Propagation](http://www.voacap.com/area/index.html)
 - [VOACAP DR2W](https://dr2w.de/dx-propagation/)
@@ -108,7 +103,7 @@
 - [DxLook](https://dxlook.com/)
 - [HF MUF](https://prop.kc2g.com) *
 - [CT1BOH Propagation Index](https://qsl.net/ct1boh/propindex1.html) *
-- [Smith-Chart](https://www.fritz.dellsperger.net/smith.html)
+- [Smith-Chart](http://www.fritz.dellsperger.net/smith.html)
 - [SimNEC](https://www.ae6ty.com/smith_charts/)
 - [MMana-Gal](http://gal-ana.de/)
 - [4NEC2](https://www.qsl.net/4nec2/)
@@ -122,12 +117,12 @@
 - [4X4XM propagation pages](https://www.qsl.net/4x4xm/HF-Propagation.htm)
 - [HF Propagation for Beginners](https://qslshack.com/ham_radio_news/posts/hf-propagation-for-beginners.html)
 - [HamSQL solar](http://www.hamqsl.com/solar.html)
-- [NOAA WATCH](https://www.swpc.noaa.gov/products/alerts-watches-and-warnings)
-- [NOAA Forecast](https://www.swpc.noaa.gov/forecasts) *
-- [NOAA K-Index](https://www.swpc.noaa.gov/products/planetary-k-index)
+- [NOAA WATCH](https://www.spaceweather.gov/products/alerts-watches-and-warnings)
+- [NOAA Forecast](https://www.spaceweather.gov/forecasts) *
+- [NOAA K-Index](https://www.spaceweather.gov/products/planetary-k-index)
 - [SpaceWeatherLive](https://www.spaceweatherlive.com/en/solar-activity.html)
 - [SpaceWeather](https://spaceweather.com)
-- [SolarHAM](https://www.solarham.net) *
+- [SolarHAM](https://www.solarham.com/) *
 - [W5MMW Solar](https://solar.w5mmw.net)
 - [Repeaters Book - OM](https://www.repeaterbook.com/row_repeaters/index.php?state_id=SK)
 - [Repeaters OM](https://sites.google.com/site/prevadzace/)
@@ -135,10 +130,10 @@
 - [WSPRNET](https://www.wsprnet.org/drupal/wsprnet/map)
 - [AirScout](http://airscout.eu/index.php)
 - [OK1CDJ Path Profile](https://profile.ok1cdj.com/)
-- [HAM DX Map](https://dxmap.f5uii.net/#)
+- [HAM DX Map](https://hamdxmap.com/)
 - [ADIF-to-QSL-label](https://github.com/s53zo/ADIF-to-QSL-label)
 - [ADIF-to-QSL-label web](https://s53zo.github.io/ADIF-to-QSL-label/make_qsl_labels.html)
-- [QSO Map](https://qsomap.cqgma.org/ADIF_to_Karte.php)
+- [QSO Map](https://www.gma.rocks/qsomap/ADIF_to_Karte.php)
 - [QStory](https://yt3md.com/)
 - [EdiLog Map](https://lz5zo.org/ham/edilogmap.html)
 - [SH6](https://github.com/s53zo/SH6)
@@ -200,15 +195,15 @@
 
 ### HAM satellite links ###
 - [Orbitron](http://www.stoff.pl/)
-- [GPredict](http://gpredict.oz9aec.net/)
+- [GPredict](https://oz9aec.dk/gpredict/)
 - [FM Sat Frequencies](https://www.amsat.org/fm-satellite-frequency-summary/)
 - [Tevel FM SAT status](https://www.df2et.de/tevel/)
-- [Amsat On-line prediction](http://www.amsat.org/track/index.php)
-- [DK3WN Satellite status](http://www.dk3wn.info/p/?page_id=29535)
+- [Amsat On-line prediction](https://predict.amsat.org/)
+- [DK3WN Satellite status](https://www.satblog.info/)
 - [Satellite tracking site](http://www.n2yo.com/?s=40967)
 - [SatTracker Boscolab](https://sattracker.boscolab.de/)
 - [Amsat satellite list](https://www.amsat.org/two-way-satellites/)
-- [Amsat status](http://www.amsat.org/status/)
+- [Amsat status](https://status.amsat.org/)
 - [Heavens Above](http://heavens-above.com/AmateurSats.aspx?lat=0&lng=0&loc=Unspecified&alt=0&tz=UCT)
 - [Saudisat 1C - SO-50](http://www.satview.org/?sat_id=27607U)
 - [TinyGS LoRa](https://tinygs.com/)
@@ -239,7 +234,7 @@
 - [Hams.com](https://hams.com/)
 - [ILLW Lighthouse Weekend](https://illw.net/)
 - [Toroids data](http://toroids.info)
-- [Toroid vendors comparison](https://palomar-engineers.com/ferrite-products/ferrite-cores/toroid-cross-reference)
+- [Toroid vendors comparison](https://palomar-engineers.com/ferrite-cores-for-rfi-emi-noise-suppression-mix-31-43-61-75-palomar-engineers/ferrite-cores/toroid-cross-reference/)
 - [kmitocty.cz](https://kmitocty.cz/)
 - [Crimping connectors guide](https://www.mattmillman.com/info/crimpconnectors/)
 - [DLARC archive](https://archive.org/details/dlarc?tab=collection)
@@ -248,7 +243,7 @@
 - [Olivia](https://oliviadigitalmode.org/)
 - [VARA Modem](https://varamodem.com/)
 - [JS8Call](http://js8call.com/)
-- [FeldHell EU](https://feldhell.net/)
+- [Feld Hell Club](https://sites.google.com/site/feldhellclub/)
 - [WSJT-X](https://wsjtx.github.io/wsjtx/index.html)
 - [APRS](https://how.aprs.works)
 - [APRS.fi](https://aprs.fi)
@@ -262,7 +257,7 @@
 - [MeshCore](https://meshcore.io/)
 - [MeshCore Blog](https://blog.meshcore.io/)
 - [MeshCore BA](https://mesh.om3kff.sk/)
-- [MeshCore Flasher](https://flasher.meshcore.dev/)
+- [MeshCore Flasher](https://flasher.meshcore.io/)
 - [MeshCore Analyzer](https://analyzer.letsmesh.net)
 - [LibreTag](https://cypherpunk.today/libretag/)
 - [Sherwood Engineering](http://sherweng.com/table.html) *
@@ -314,7 +309,6 @@
 - [Contest calendar OM3KFF/OM5M (by OM5AST) iCal](https://calendar.google.com/calendar/ical/c_4f7227e24dc7b9dfccdfe05685e6198605fe9d3cd68ddbf7d96358210224d481%40group.calendar.google.com/public/basic.ics)
 - [Contest calendar WA7BNM](http://www.contestcalendar.com/contestcal.html)
 - [Contest calendar SK3BG](http://www.sk3bg.se/contest/)
-- [Contest calendar DL2NBY](https://sites.google.com/site/dl2nbycontestcalendar/)
 
 ### HAM Eshops
 #### I'm not affiliated with any of these eshops
