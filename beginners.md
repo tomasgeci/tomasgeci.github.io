@@ -74,7 +74,8 @@ OM3KFF HamRadio Links
 
 ### Šírenie KV
 
-- [Ionogram Pruhonice](https://digisonda.ufa.cas.cz/)
+- [Ionogram Pruhonice](http://digisonda.ufa.cas.cz/latestFrames.htm)
+- [Ako pracovať s Ionogramom 1](https://www.ok1kze.com/radioklub/historie-2/ionogram-a-souvislost-s-delkou-skoku-odrazem-od-ionosfery)
 - [Ako pracovať s Ionogramom 2](https://ok1dn.webnode.cz/news/ionogram/)
 - [DX propagation tool](https://dr2w.de/dx-propagation/)
 
@@ -121,7 +122,7 @@ OM3KFF HamRadio Links
 - [Logger32](https://www.logger32.net/) - freeware, Windows
 - [SwissLog](https://www.swisslogforwindows.com/) - freeware, Windows
 - [Hamradio Deluxe](https://www.hamradiodeluxe.com/) - shareware, Windows
-- [KLog](https://github.com/ea4k/klog) - openSource, Windows, Mac, Linux
+- [KLog](https://www.klog.xyz/) - openSource, Windows, Mac, Linux
 - [Qlog](https://github.com/foldynl/QLog) - openSource, Windows, Linux
 - [CQRLOG](https://www.cqrlog.com/) - openSource, Linux
 - [MacLogger DX](https://www.dogparksoftware.com/MacLoggerDX.html) - shareware, Mac
@@ -175,7 +176,7 @@ OM3KFF HamRadio Links
 
 ## Hamradio v OM
 
-- [Prevádzka rádioamatérkych staníc 2022](https://static.slov-lex.sk/pdf/SK/ZZ/2022/291/ZZ_2022_291_20220901.pdf)
+- [Prevádzka rádioamatérkych staníc 2022](https://www.slov-lex.sk/static/pdf/2022/291/ZZ_2022_291_20220901.pdf)
 - [Vyhláška §291/2022 - predpisy](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2022/291/)
 - [Slovenský sväz rádioamatérov](https://www.hamradio.sk/)
 - [OM CallBook](https://depe.sk/omcb/)
@@ -194,9 +195,10 @@ OM3KFF HamRadio Links
 ## Radioamatérsky software a mobilné aplikácie
 
 - [CHIRP](https://chirpmyradio.com/projects/chirp/wiki/Download) - SW na správu pamäte pre rúčky a mobilky
+- [SolarData](https://apps.apple.com/us/app/solar-data-propagation/id1298061915) - podmienky šírenia, iOS, iPadOS
 - [APRS.FI iphone](https://apps.apple.com/us/app/aprs-fi/id922155038) - APRS klient, iOS, iPadOS
 - [APRSdroid](https://aprsdroid.org/) - APRS klient, Android
-- [RepeaterBook](https://www.repeaterbook.com/) - web, iOS, iPadOS, Android
+- [RepeaterBook](https://www.repeaterbook.com/index.php/en-us/) - web, iOS, iPadOS, Android
 - [SotaFinder](https://www.zbm2.com/sota.html) - iOS, iPadOS, Android
 - Echolink - iOS, Android
 - HamAlert - iOS, Android
