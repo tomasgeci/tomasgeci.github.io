@@ -1,4 +1,4 @@
-OM3KFF HamRadio Links
+OM5AST HamRadio Links
 ======
 
 ## Antény
