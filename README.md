@@ -32,7 +32,7 @@
 ### Loggers ###
 #### QSO logging
 - [QLog (Win, Linux, Mac)](https://github.com/foldynl/QLog)
-- [CQRLOG (Linux, Mac)](https://www.cqrlog.com/)
+- [CQRLOG (Win, Linux, Mac)](https://cqrlog.ok2cqr.com/)
 - [Log4OM (Win)](https://www.log4om.com/)
 - [OpsLog (Win, Linux, Mac)](https://opslog.f4bpo.com/)
 - [Wavelog (Web)](https://www.wavelog.org/)
