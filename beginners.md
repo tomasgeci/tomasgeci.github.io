@@ -123,7 +123,7 @@ OM5AST HamRadio Links
 - [Hamradio Deluxe](https://www.hamradiodeluxe.com/) - shareware, Windows
 - [KLog](https://github.com/ea4k/klog) - openSource, Windows, Mac, Linux
 - [Qlog](https://github.com/foldynl/QLog) - openSource, Windows, Linux
-- [CQRLOG](https://www.cqrlog.com/) - openSource, Linux
+- [CQRLOG](https://www.cqrlog.com/) - openSource, Windows, Linux, Mac
 - [MacLogger DX](https://www.dogparksoftware.com/MacLoggerDX.html) - shareware, Mac
 - [RumLog](https://dl2rum.de/rumsoft/RUMLog.html) - shareware, Mac
 - [RumLog2go](https://dl2rum.de/rumsoft/RUMlog2Go.html) - shareware, IOS, iPadOS
